@@ -30,7 +30,7 @@ export const Item2 = () => {
         <div className='flex flex-col p-4'>
             <h2 className={`text-4xl p-8 text-center  ${caveat.className}`}>Maten</h2>
             <p>
-            Giraffen har en egen kock som lagar mat från grunden och i möjligaste mån med 
+            På Giraffen lagar personalen all mat från grunden och i möjligaste mån med 
             ekologiska och närproducerade råvaror. Maten är även en del av den pedagogiska
              verksamheten. Det skapar nyfikenhet och förståelse för matens ursprung och betydelse.
             </p>
