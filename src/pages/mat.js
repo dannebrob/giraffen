@@ -24,7 +24,7 @@ export default function Mat() {
         <div className='mx-10 md:w-1/2 py-10'>
           <h1 className={`text-center ${caveat.className} text-4xl py-10`}>Mat</h1>
           <p className='pb-4'>
-          Giraffen har en egen kock som lagar mat från grunden och i möjligaste mån med 
+          På Giraffen lagar personalen all mat från grunden och i möjligaste mån med 
           ekologiska och närproducerade råvaror. Veckomenyn varierar, det bjuds på fisk 
           minst en gång i veckan, matiga soppor, husmanskost och olika vegetariska rätter. 
           Specialkost för de barn som behöver eller önskar det är en självklarhet.
